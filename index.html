@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PianoMeister: watch it, loop it, play it</title>
+<meta name="description" content="PianoMeister turns piano MIDI files into a 3D note highway you can slow down, loop and play along with. Free, in your browser.">
+<link rel="canonical" href="https://mwmckenzie.github.io/pianomeister/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PianoMeister">
+<meta property="og:description" content="Watch it. Loop it. Play it. Piano practice on a 3D note highway, free in your browser.">
+<meta property="og:url" content="https://mwmckenzie.github.io/pianomeister/">
+<meta property="og:image" content="https://mwmckenzie.github.io/pianomeister/images/practice.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05070f">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav wrap">
+  <a class="brand" href="#top"><img src="images/icon.svg" width="32" height="32" alt="">PianoMeister</a>
+  <nav aria-label="Page"><a href="#practice">Practice</a><a href="#play">Play along</a><a href="#looks">Looks</a></nav>
+  <a class="button small" href="https://mwmckenzie.github.io/pianomeister-online/">Open the app</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <video id="clip" autoplay muted loop playsinline poster="images/look-default.jpg" aria-label="A song playing on the note highway"><source src="images/highway.webm" type="video/webm"></video>
+  <div class="hero-text wrap">
+    <h1>Watch it. Loop it.<br>Play it.</h1>
+    <p class="lead">PianoMeister turns piano songs into a 3D note highway you can slow down, loop and play along with.</p>
+    <p class="actions"><a class="button" href="https://mwmckenzie.github.io/pianomeister-online/">Open the app</a><a class="button ghost" href="#practice">See how it works</a></p>
+    <p class="small-print">Free, in your browser: no install, no account.</p>
+  </div>
+  <button class="pause" id="pause" type="button" hidden>Pause video</button>
+</section>
+
+<section class="wrap" id="practice">
+  <h2>Practice the bars that need it</h2>
+  <p class="intro">Here, bars 17 to 32 of the Minuet in G repeat at 85% speed, with two beats of run-up each time.</p>
+  <a class="shot" href="https://mwmckenzie.github.io/pianomeister-online/"><img src="images/practice.jpg" width="1600" height="900" alt="The Minuet in G looping bars 17 to 32 at 85% tempo, with the playback options beside the note highway"></a>
+  <ul class="features">
+    <li><h3>Loop the hard part</h3><p>Pick any range of bars and it repeats, with a few beats of run-up if you want them.</p></li>
+    <li><h3>Set your own pace</h3><p>Slow the song down without changing its pitch, and add a metronome.</p></li>
+    <li><h3>One hand at a time</h3><p>Mute a hand to play it yourself, or listen to it alone. Boxes on the highway show where each hand goes next.</p></li>
+    <li><h3>Bookmarks remember it all</h3><p>Save a passage with its loop, tempo and hands, and come back to it in one press.</p></li>
+    <li><h3>45 songs included</h3><p>Beginner to advanced, Bach to Joplin. Or add MIDI files of your own.</p></li>
+    <li><h3>Private, and works offline</h3><p>It runs entirely in your browser. Nothing is uploaded, and it works offline once loaded.</p></li>
+  </ul>
+</section>
+
+<section class="wrap" id="how">
+  <h2>From first try to full speed</h2>
+  <ol class="steps">
+    <li><h3>Pick a passage</h3><p>Drag across the notes in the loop editor, or type the bars.</p></li>
+    <li><h3>Slow it down</h3><p>Find a tempo you can play cleanly.</p></li>
+    <li><h3>Take a hand</h3><p>Let PianoMeister play one hand while you play the other.</p></li>
+    <li><h3>Bring it up to speed</h3><p>Raise the tempo as it gets easier. Your stats show the progress.</p></li>
+  </ol>
+</section>
+
+<section class="wrap" id="play">
+  <h2>Play along on your own keyboard</h2>
+  <p class="intro">Connect a MIDI keyboard and the keys you press light up on screen, right where the notes land. Choose the hand you're playing, and PianoMeister goes quiet on that one.</p>
+  <a class="shot" href="https://mwmckenzie.github.io/pianomeister-online/"><img src="images/play-along.jpg" width="1600" height="900" loading="lazy" alt="Canon in D on the note highway, with the keys being pressed outlined in bright blue"></a>
+  <p class="note">Works in Chrome, Edge and Firefox. Every other feature works without a keyboard.</p>
+</section>
+
+<section class="wrap">
+  <h2>See the whole song, and how far you've come</h2>
+  <p class="intro">Lay the song out from first bar to last and drag to choose a loop. Then watch your minutes, streaks and tempo add up.</p>
+  <div class="looks">
+    <figure><img src="images/editor.jpg" width="1600" height="900" loading="lazy" alt="The loop editor: every note of the song, with bars 17 to 32 selected and the saved bookmarks below"><figcaption><strong>Loop editor</strong> with your bookmarks under the notes</figcaption></figure>
+    <figure><img src="images/stats.jpg" width="1600" height="900" loading="lazy" alt="The stats page: practice time, sessions, streak, minutes per day and top songs"><figcaption><strong>Stats</strong> shown with sample data</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" id="looks">
+  <h2>Fifteen looks for the highway</h2>
+  <p class="intro">From note names on every key to a full light show. Change anything, and save looks of your own.</p>
+  <div class="looks">
+    <figure><img src="images/look-study.jpg" width="1600" height="900" loading="lazy" alt="The Study look"><figcaption><strong>Study</strong> with Prelude in C</figcaption></figure>
+    <figure><img src="images/look-night-focus.jpg" width="1600" height="900" loading="lazy" alt="The Night Focus look"><figcaption><strong>Night Focus</strong> with Gymnopédie No. 1</figcaption></figure>
+    <figure><img src="images/look-ember.jpg" width="1600" height="900" loading="lazy" alt="The Ember look"><figcaption><strong>Ember</strong> with Moonlight Sonata</figcaption></figure>
+    <figure><img src="images/look-fireworks.jpg" width="1600" height="900" loading="lazy" alt="The Fireworks look"><figcaption><strong>Fireworks</strong> with The Entertainer</figcaption></figure>
+    <figure><img src="images/look-mist.jpg" width="1600" height="900" loading="lazy" alt="The Mist look"><figcaption><strong>Mist</strong> with Nocturne, Op. 9 No. 2</figcaption></figure>
+    <figure><img src="images/look-hazard.jpg" width="1600" height="900" loading="lazy" alt="The Hazard look"><figcaption><strong>Hazard</strong> with Golliwogg's Cakewalk</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap split devices">
+  <div>
+    <h2>Your library, on any screen</h2>
+    <p class="intro">Search and tag your songs, make playlists to just sit back and listen, and back everything up to a file. On a phone or tablet, the layout adapts.</p>
+    <img class="library" src="images/library.jpg" width="1600" height="900" loading="lazy" alt="The library, with songs, tags and details">
+  </div>
+  <div class="phones">
+    <img src="images/phone-home.jpg" width="780" height="1560" loading="lazy" alt="The home screen on a phone, ready to resume the last passage">
+    <img src="images/phone-play.jpg" width="780" height="1560" loading="lazy" alt="A looped passage on a phone">
+  </div>
+</section>
+
+<section class="wrap" id="algorhythmidi">
+  <div class="sibling split">
+    <div>
+      <p class="sibling-brand"><img src="images/algorhythmidi.svg" width="32" height="32" alt="">Algorhythmidi</p>
+      <h2>Run out of songs? Make new ones.</h2>
+      <p>Algorhythmidi learns from one song and writes you new ones. Save one as MIDI, add it to your PianoMeister library, and practice a piece nobody has played before.</p>
+      <p class="actions"><a class="button ghost" href="https://mwmckenzie.github.io/algorithmidi/">Meet Algorhythmidi</a></p>
+    </div>
+    <a href="https://mwmckenzie.github.io/algorithmidi/" tabindex="-1" aria-hidden="true"><img src="images/algorhythmidi.jpg" width="1600" height="900" loading="lazy" alt=""></a>
+  </div>
+</section>
+
+<section class="wrap last">
+  <h2>What will you play first?</h2>
+  <p class="actions"><a class="button" href="https://mwmckenzie.github.io/pianomeister-online/">Open the app</a></p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Matthew McKenzie</p>
+  <p><a href="https://github.com/mwmckenzie/pianomeister-online">App source code</a><a href="https://github.com/mwmckenzie/pianomeister">This page on GitHub</a><a href="https://mwmckenzie.github.io/algorithmidi/">Algorhythmidi</a></p>
+</footer>
+<script>
+// Moving pictures need a way to stop, and none play for those who ask for less motion.
+const clip = document.getElementById('clip')
+const pause = document.getElementById('pause')
+const label = () => (pause.textContent = clip.paused ? 'Play video' : 'Pause video')
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  clip.autoplay = false
+  clip.pause()
+}
+clip.addEventListener('play', label)
+clip.addEventListener('pause', label)
+pause.addEventListener('click', () => (clip.paused ? clip.play() : clip.pause()))
+pause.hidden = false
+label()
+</script>
+</body>
+</html>
